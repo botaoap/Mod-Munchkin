@@ -1,0 +1,5 @@
+# Nomes que o mod NUNCA deve traduzir (jogadores, amigos, bots).
+# Escreva um nome por linha, exatamente como aparece no jogo.
+# Depois rode: instalar.bat -SoAtualizarTraducao
+# Linhas que comecam com # sao ignoradas.
+

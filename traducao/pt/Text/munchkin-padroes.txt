@@ -9,3 +9,10 @@ r:"^Lose (\d+) Levels$"=Perca $1 Níveis
 r:"^Lose a Level$"=Perca um Nível
 r:"^Lose a level\.$"=Perca um nível.
 r:"^Turn (\d+)$"=Turno $1
+
+//// Nomes de jogadores: nao traduzir
+// Nomes com numero ou "_" (ex.: Gabriel_92, xXMunchkinXx2) ficam no original.
+r:"^(\S*[0-9_]\S*)$"=$1
+// "Fulano's Turn" -> "Vez de Fulano" (o nome nao e traduzido)
+r:"^(.+)'s Turn$"=Vez de $1
+r:"^(.+)'s turn$"=Vez de $1
