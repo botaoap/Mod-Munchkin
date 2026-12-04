@@ -1,0 +1,158 @@
+// Munchkin Digital - Traducao PT-BR
+// Termos fixos do jogo e da interface. Formato: Texto original=Traducao
+// Estes termos tem prioridade sobre a traducao automatica.
+// Para usar "=" no texto, escreva "\=". Quebra de linha: "\n".
+// Terminologia baseada na edicao brasileira do jogo de cartas.
+
+//// Fases do turno
+Kick Open the Door=Chutar a Porta
+Kick open the door=Chutar a porta
+Look for Trouble=Procurar Encrenca
+Look For Trouble=Procurar Encrenca
+Loot the Room=Saquear a Sala
+Loot The Room=Saquear a Sala
+Charity=Caridade
+End Turn=Encerrar Turno
+Your Turn=Sua Vez
+Your turn=Sua vez
+
+//// Combate
+Combat=Combate
+Fight=Lutar
+Run Away=Fugir
+Run away=Fugir
+Ask for Help=Pedir Ajuda
+Ask for help=Pedir ajuda
+Help=Ajudar
+Bad Stuff=Coisa Ruim
+Bad Stuff:=Coisa Ruim:
+Escape=Fuga
+Win=Vitória
+Lose=Derrota
+Victory!=Vitória!
+Victory=Vitória
+Defeat=Derrota
+Wandering Monster=Monstro Errante
+Monster=Monstro
+Monsters=Monstros
+Undead=Morto-Vivo
+Go Up a Level=Suba um Nível
+Go Up A Level=Suba um Nível
+
+//// Cartas e tipos
+Door=Porta
+Doors=Portas
+Treasure=Tesouro
+Treasures=Tesouros
+Curse=Maldição
+Curse!=Maldição!
+Curses=Maldições
+Level=Nível
+Levels=Níveis
+Gold=Ouro
+Gold Pieces=Peças de Ouro
+Bonus=Bônus
+One-Shot=Uso Único
+Usable Once Only=Uso Único
+Item=Item
+Items=Itens
+Big=Grande
+Headgear=Capacete
+Armor=Armadura
+Footgear=Calçado
+1 Hand=1 Mão
+2 Hands=2 Mãos
+Two Hands=Duas Mãos
+One Hand=Uma Mão
+Hand=Mão
+Equipped=Equipado
+Carried=Carregado
+Backpack=Mochila
+Race=Raça
+Class=Classe
+Super Munchkin=Super Munchkin
+Half-Breed=Mestiço
+Enhancer=Intensificador
+Hireling=Ajudante
+Steed=Montaria
+
+//// Racas e classes
+Human=Humano
+Elf=Elfo
+Dwarf=Anão
+Halfling=Halfling
+Orc=Orc
+Gnome=Gnomo
+Warrior=Guerreiro
+Wizard=Mago
+Cleric=Clérigo
+Thief=Ladrão
+Bard=Bardo
+Ranger=Ranger
+
+//// Acoes
+Play=Jogar
+Discard=Descartar
+Sell=Vender
+Sell Items=Vender Itens
+Equip=Equipar
+Unequip=Desequipar
+Trade=Trocar
+Accept=Aceitar
+Decline=Recusar
+Pass=Passar
+Draw=Comprar
+Steal=Roubar
+Ready=Pronto
+Confirm=Confirmar
+Cancel=Cancelar
+Continue=Continuar
+Back=Voltar
+Close=Fechar
+Next=Próximo
+Skip=Pular
+Done=Concluído
+OK=OK
+Yes=Sim
+No=Não
+
+//// Menus
+Single Player=Um Jogador
+Multiplayer=Multijogador
+Tutorial=Tutorial
+Settings=Configurações
+Options=Opções
+Profile=Perfil
+Store=Loja
+Shop=Loja
+Credits=Créditos
+Quit=Sair
+Exit=Sair
+Quit Game=Sair do Jogo
+Main Menu=Menu Principal
+Resume=Retomar
+Language=Idioma
+Music=Música
+Sound Effects=Efeitos Sonoros
+Master Volume=Volume Geral
+Fullscreen=Tela Cheia
+Resolution=Resolução
+Graphics=Gráficos
+Audio=Áudio
+Loading...=Carregando...
+Loading=Carregando
+Players=Jogadores
+Player=Jogador
+Host=Hospedar
+Join=Entrar
+Invite=Convidar
+Friends=Amigos
+Lobby=Sala
+Create Game=Criar Partida
+Start Game=Iniciar Partida
+New Game=Novo Jogo
+Easy=Fácil
+Normal=Normal
+Hard=Difícil
+Winner=Vencedor
+Game Over=Fim de Jogo
