@@ -1,0 +1,11 @@
+// Padroes com numeros (regex). Nao funcionam em arquivos que comecam com "_".
+r:"^Level (\d+)$"=Nível $1
+r:"^Level: (\d+)$"=Nível: $1
+r:"^\+(\d+) Bonus$"=+$1 de Bônus
+r:"^(\d+) Gold Pieces$"=$1 Peças de Ouro
+r:"^(\d+) Gold$"=$1 de Ouro
+r:"^Go Up (\d+) Levels$"=Suba $1 Níveis
+r:"^Lose (\d+) Levels$"=Perca $1 Níveis
+r:"^Lose a Level$"=Perca um Nível
+r:"^Lose a level\.$"=Perca um nível.
+r:"^Turn (\d+)$"=Turno $1
