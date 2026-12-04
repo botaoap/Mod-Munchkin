@@ -1,0 +1,4 @@
+// Munchkin Digital - PT-BR: texto das cartas
+// Preencha depois de coletar os textos com Endpoint=Passthrough (veja o README).
+// Coloque cada carta como: Nome em inglês=Nome em português
+// e o texto de regra completo em uma linha, usando \n nas quebras.

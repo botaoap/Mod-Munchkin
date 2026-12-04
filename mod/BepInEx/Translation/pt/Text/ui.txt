@@ -1,0 +1,19 @@
+// Munchkin Digital - PT-BR: interface e termos do jogo
+// Formato do XUnity.AutoTranslator: texto original=tradução
+// Uma linha por texto. Escape: \= para "=" e \n para quebra de linha.
+// Regex: sr:"^You go up (\d+) levels?$"=Você sobe $1 nível(is)
+// Glossário com os termos oficiais: docs/glossary.csv
+
+Kick Open the Door=Chutar a Porta
+Look for Trouble=Procurar Encrenca
+Loot the Room=Saquear a Sala
+Charity=Caridade
+Run Away=Fugir
+Go Up a Level=Suba um Nível
+Door=Porta
+Treasure=Tesouro
+Monster=Monstro
+Curse=Maldição
+Level=Nível
+Combat=Combate
+Help=Ajuda
