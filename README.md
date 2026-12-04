@@ -40,6 +40,18 @@ revisado aparece em inglês).
 | `ALT+R` | Recarrega os arquivos de tradução sem fechar o jogo |
 | `ALT+0` | Abre o painel do XUnity.AutoTranslator      |
 
+## Nomes de jogadores
+
+A tradução automática às vezes "traduz" nomes de jogadores. Para evitar isso:
+
+1. Abra **`nomes-jogadores.txt`** (na raiz do mod) e escreva um nome por linha, exatamente como aparece no jogo
+   (o seu nome, de amigos, de bots).
+2. Rode `instalar.bat -SoAtualizarTraducao` (com o jogo fechado). Ele protege esses nomes e apaga as traduções
+   erradas que já tinham sido salvas.
+
+Nomes com número ou `_` (ex.: `Gabriel_92`) já ficam no original automaticamente, e "Fulano's Turn" vira
+"Vez de Fulano" sem traduzir o nome.
+
 ## Atualizar só a tradução
 
 Depois de baixar uma versão nova do repositório:
