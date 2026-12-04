@@ -67,6 +67,19 @@ r:"^Level (\d+)$"=Nível $1
 - Linhas com `r:"..."` são padrões (regex) e só funcionam em arquivos cujo nome **não** começa com `_`.
 - Linhas começando com `//` são comentários.
 
+## Analisar a instalação do jogo (opcional)
+
+`tools/inspect-game.ps1` faz uma varredura só de leitura na pasta do jogo: versão do Unity, onde ficam os
+textos (asset bundles, StringTable, I2Languages...) e o idioma configurado. Ele gera `analysis/report.md`
+e copia os arquivos com texto para `analysis/copied/` (a pasta `analysis/` não vai para o Git).
+
+```
+powershell -ExecutionPolicy Bypass -File tools\inspect-game.ps1
+```
+
+Se os textos estiverem num arquivo de idioma simples, dá para trocar um idioma inteiro pelo PT-BR direto.
+O glossário com o status de cada termo está em `docs/glossary.csv`.
+
 ## Desinstalar
 
 Dê dois cliques em **`desinstalar.bat`**. Ele remove o BepInEx (`BepInEx/`, `dotnet/`, `winhttp.dll`,
